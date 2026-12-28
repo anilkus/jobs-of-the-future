@@ -1,12 +1,12 @@
-# Geleceğin Meslekleri
+# Jobs of the Future
 
 [English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Türkçe](#türkçe)
 
-**https://anilkus.github.io/gelecegin-meslekleri/**
+**https://anilkus.github.io/jobs-of-the-future/**
 
 ## English
 
-Which jobs are growing and which are shrinking? Tear off the field that suits you and see what the data from the US, China and Europe says. The name means "Jobs of the Future". The page is in Turkish and English.
+Which jobs are growing and which are shrinking? Tear off the field that suits you and see what the data from the US, China and Europe says. The page is in Turkish and English.
 
 **Features**
 
@@ -23,7 +23,7 @@ Which jobs are growing and which are shrinking? Tear off the field that suits yo
 
 ## Deutsch
 
-Welche Berufe wachsen und welche schrumpfen? Reiß das Feld ab, das zu dir passt, und sieh dir an, was Daten aus den USA, China und Europa sagen. Der Name bedeutet „Berufe der Zukunft“. Die Seite gibt es auf Türkisch und Englisch.
+Welche Berufe wachsen und welche schrumpfen? Reiß das Feld ab, das zu dir passt, und sieh dir an, was Daten aus den USA, China und Europa sagen. Die Seite gibt es auf Türkisch und Englisch.
 
 **Funktionen**
 
@@ -40,7 +40,7 @@ Welche Berufe wachsen und welche schrumpfen? Reiß das Feld ab, das zu dir passt
 
 ## Español
 
-¿Qué profesiones crecen y cuáles se reducen? Arranca el campo que más te guste y mira qué dicen los datos de EE. UU., China y Europa. El nombre significa «Profesiones del futuro». La página está en turco e inglés.
+¿Qué profesiones crecen y cuáles se reducen? Arranca el campo que más te guste y mira qué dicen los datos de EE. UU., China y Europa. La página está en turco e inglés.
 
 **Funciones**
 

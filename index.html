@@ -83,7 +83,7 @@ ol.sira{padding:0 0 0 2.1em}ol.sira li{padding:6px 0;border-top:1.5px solid #1b1
 #kay ol{padding:0 0 0 1.5em;margin-top:22px;max-width:52em}#kay li{padding:7px 0 7px .3em;overflow-wrap:anywhere}
 #kay h3{font-size:1.25rem;font-weight:800;margin-top:30px}
 .not{max-width:44em;margin-top:14px}
-footer{padding:80px 0 40px;font-weight:600}
+footer{padding:80px 0 40px}footer a{font-weight:700}footer p{margin-top:6px;font-size:.97rem}
 .yok{padding:20px 0}
 @media(max-width:940px){.uc{grid-template-columns:1fr 1fr}#liste{columns:2}}
 @media(max-width:620px){
@@ -102,7 +102,7 @@ footer{padding:80px 0 40px;font-weight:600}
 <div id="sz"><div class="dag"></div><div class="ack"></div></div>
 <div class="ara"><input id="q" type="search"><select id="yil"></select></div><p class="say" role="status"></p><ul id="liste"></ul><button class="dgm" id="hepsi"></button></section>
 <section class="b" id="kay"></section>
-</main><footer data-t="alt"></footer></div>
+</main><footer><a href="https://anilkus.github.io/">Made by Anıl Kuş</a><p data-t="alt"></p></footer></div>
 <script>
 // Dil seçimi bütün Anıl Apps uygulamalarında ortaktır (?lang=en ya da ?lang=tr ile de açılır)
 const EN=(()=>{const q=new URLSearchParams(location.search).get('lang');let d=q==='en'||q==='tr'?q:null;try{if(d)localStorage.setItem('dil',d);else d=localStorage.getItem('dil')}catch(e){}return(d||((navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en'))==='en'})();
@@ -180,7 +180,7 @@ const W2=[['Posta çalışanı','Postal workers'],['Veri giriş elemanı','Data 
 const M={ad:_('Geleceğin Meslekleri','Jobs of the Future'),giris:_('Hangi meslekler büyüyor, hangileri küçülüyor? ABD, Çin ve Avrupa\'nın resmi verilerine baktık, yanına 295 meslekli bir gelecek listesi koyduk.','Which jobs are growing and which are shrinking? We checked official data from the US, China and Europe, and put a list of 295 future jobs next to it.'),
  soru:_('Sana yakın olanı kopar:','Tear off the one that suits you:'),v1:_('Kim ne diyor?','Who says what?'),v2:_('Her bölge farklı şey ölçüyor. ABD on yıllık tahmin yapıyor, Çin yeni meslekleri resmen tanıyor, Avrupa bugünkü açığı sayıyor, Dünya Ekonomik Forumu işverenlere soruyor. O yüzden rakamları yan yana koyup yarıştırma.','Each region measures something different. The US forecasts ten years ahead, China officially recognises new occupations, Europe counts today\'s shortages, and the World Economic Forum asks employers. So do not rank the numbers against each other.'),
  l1:_('295 meslekli gelecek listesi','A list of 295 future jobs'),l2:_('Doç. Dr. Şebnem Özdemir\'in 2019\'dan beri güncellediği liste. Hangi mesleğin gerçekleştiği onun değerlendirmesi, resmi istatistik değil. Bir renge dokun, listeyi süz.','Maintained by Assoc. Prof. Şebnem Özdemir since 2019. Whether a job has come true is her assessment, not an official statistic. Tap a colour to filter the list.'),
- alt:_('Anıl Kuş hazırladı. Kariyer kararı için tek başına yeterli değildir.','Made by Anıl Kuş. Not enough on its own for a career decision.')};
+ alt:_('Bu sayfa kariyer kararı için tek başına yeterli değildir.','This page is not enough on its own for a career decision.')};
 document.title=M.ad;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=M[e.dataset.t]);
 $('#dil').textContent=EN?'Türkçe':'English';$('#dil').onclick=dilDegis;$('#geri').href+=EN?'?lang=en':'?lang=tr';
 const lk=k=>`<a href="${KAY[k][1]}" target="_blank" rel="noopener">${KAY[k][0]}</a>`;
